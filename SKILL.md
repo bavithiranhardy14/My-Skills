@@ -1,6 +1,15 @@
 ---
 name: setup-locust-master-slave
 description: Setup and configure Locust master-slave distributed load testing with Docker. Use when: scaling load tests across multiple workers, distributing load across containers, setting up CI/CD load testing pipelines, testing high-throughput APIs.
+version: 1.0.0
+author: bavithiranhardy14
+license: MIT
+tags: [locust, load-testing, docker, performance, distributed]
+testingTypes: [performance]
+frameworks: [locust]
+languages: [python]
+domains: [api]
+agents: [github-copilot, cursor, claude-code]
 ---
 
 # Locust Master-Slave Distributed Load Testing
